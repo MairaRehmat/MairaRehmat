@@ -7,6 +7,11 @@
 ---
 
 <p align="center">
+  <img src="./assets/about-card.png" alt="" width="100%" />
+</p>
+---
+
+<p align="center">
   <img src="./assets/ninja-id%20achiement.jpeg" alt="" width="100%" />
 </p>
 
@@ -25,10 +30,6 @@
 </div>
 ---
 
-<p align="center">
-  <img src="./assets/about-card.png" alt="" width="100%" />
-</p>
----
 __________________________________________________________________________
 
 ---
