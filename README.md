@@ -5,11 +5,6 @@
 </p>
 
 ---
-
-## About Me
-
-Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on building secure systems, researching defensive and offensive security concepts, and applying AI to practical problems.
-
 <p align="center">
   <img src="./assets/about-card.png" alt="" width="100%" />
 </p>
