@@ -39,11 +39,10 @@ __________________________________________________________________________
 
 ---
 
-## Let's Connect
+<p align="center">
+  <img src="./assets/connect-card.png" alt="" width="100%" />
+</p>
 
 * **LinkedIn:** [Connect on LinkedIn](https://linkedin.com)
 * **Projects:** [View GitHub Projects](https://github.com/MairaRehmat?tab=repositories)
 
-<p align="center">
-  <img src="./assets/connect-card.png" alt="" width="100%" />
-</p>
