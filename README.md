@@ -16,6 +16,8 @@
   <img src="./assets/ninja-id%20achiement.jpeg" alt="" width="100%" />
 </p>
 
+---
+
 <p align="center">
   <img src="./assets/experince%20card.jpeg" alt="" width="100%" />
 </p>
@@ -26,6 +28,7 @@
   <img src="./assets/certifications.png" alt="" width="100%" />
 </p>
 
+---
 
 <div align="center">
   <img src="./assets/team7-dance.gif" alt="" width="420" />
@@ -66,6 +69,8 @@
 <img src="./assets/chibi-walk.gif" alt="" width="240" />
 
 <br />
+
+---
 
 <strong>GIVE UP ON YOUR DREAMS AND DIE.</strong>
 
