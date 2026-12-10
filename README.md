@@ -11,6 +11,10 @@
 
 ---
 <p align="center">
+  <img src="./assets/ninja-id%20achiement.jpeg" alt="" width="100%" />
+</p>
+
+<p align="center">
   <img src="./assets/experince%20card.jpeg" alt="" width="100%" />
 </p>
 
@@ -19,9 +23,6 @@
   <img src="./assets/certifications.png" alt="" width="100%" />
 </p>
 __________________________________________________________________________
-<p align="center">
-  <img src="./assets/ninja-id%20achiement.jpeg" alt="" width="100%" />
-</p>
 
 ---
 
