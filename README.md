@@ -66,7 +66,7 @@ __________________________________________________________________________
 <br />
 
 <img src="./assets/chibi-walk.gif" alt="" width="240" />
-
+---
 <br />
 
 <strong>GIVE UP ON YOUR DREAMS AND DIE.</strong>
