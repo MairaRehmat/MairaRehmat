@@ -24,9 +24,17 @@ Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on b
 * Applied cybersecurity best practices in assigned tasks.
 * Gained hands-on exposure to network and information security concepts.
 
+<p align="center">
+  <img src="./assets/experience-aot.jpg" alt="" width="100%" />
+</p>
+
 ---
 
 ## Medals and Certifications
+
+<p align="center">
+  <img src="./assets/medals-aot.jpg" alt="" width="100%" />
+</p>
 
 | Credential | Issuer / Platform | Date |
 | :--- | :--- | :--- |
@@ -36,12 +44,6 @@ Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on b
 | **AI for Beginners** | HP LIFE | Jun 2026 |
 | **Cyber Security Intern** | Decode Labs | Jul 2026 |
 | **Deloitte Australia - Cyber Job Simulation** | Forage | Jun 2026 |
-
-<!-- Agar aap apni medals/achievements ki image lagana chahein to neeche wali line ka path apni repo ke mutabik update karein (alt="" rakhein taake naam show na ho):
-<p align="center">
-  <img src="./assets/medals.png" alt="" width="100%" />
-</p>
--->
 
 ---
 
@@ -68,12 +70,6 @@ Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on b
 * **Role:** Cybersecurity & AI Developer
 * **Status:** Building security & AI projects and expanding verified credentials
 * **Repositories:** Explore active code and project builds on [GitHub](https://github.com/MairaRehmat?tab=repositories)
-
-<!-- Agar dashboard ya ID card image add karni ho to exact path dein:
-<p align="center">
-  <img src="./assets/dashboard.png" alt="" width="100%" />
-</p>
--->
 
 ---
 
