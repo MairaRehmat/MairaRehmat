@@ -57,9 +57,7 @@ __________________________________________________________________________
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MairaRehmat)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com)
-[![Threads](https://img.shields.io/badge/THREADS-000000?style=for-the-badge&logo=threads&logoColor=white)](https://threads.net)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
 
 <br />
 
@@ -67,7 +65,7 @@ __________________________________________________________________________
 
 <br />
 
-<img src="./assets/team7-dance.gif" alt="" width="240" />
+<img src="./assets/chibi-walk.gif" alt="" width="240" />
 
 <br />
 
