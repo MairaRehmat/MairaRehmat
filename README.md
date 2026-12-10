@@ -1,49 +1,83 @@
 <div align="center">
 
-<img src="assets/first_page.jpg" alt="Maira Rehmat - Cybersecurity & AI Developer" width="100%" />
+# Maira Rehmat
+### Cybersecurity & AI Developer
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maira%20Rehmat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maira-rehmat-29b7272bb/)
-[![GitHub](https://img.shields.io/badge/GitHub-MairaRehmat-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MairaRehmat)
-
-<br/>
-
-<img src="assets/about-card.png" alt="About Me" width="100%" />
-
-<br/><br/>
-
-<img src="assets/experince_card.jpeg" alt="Experience - Decode Labs" width="100%" />
-
-<br/><br/>
-
-<img src="assets/certifications.png" alt="Medals and Certifications" width="100%" />
-
-<br/><br/>
-
-<img src="assets/ninja-id_achiement.jpeg" alt="My Ninja Achievements" width="100%" />
-
-<br/><br/>
-
-<img src="assets/jutsu-stack.jpeg" alt="Jutsu Arsenal - Tech Stack" width="100%" />
-
-<br/><br/>
-
-<a href="https://github.com/MairaRehmat?tab=repositories">
-  <img src="assets/Id-dashboard.jpeg" alt="ID Card and Projects Dashboard" width="100%" />
-</a>
-
-<br/><br/>
-
-<img src="assets/connect-card.png" alt="Let's Connect" width="100%" />
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maira-rehmat-29b7272bb/)
-[![Projects](https://img.shields.io/badge/View%20My%20Projects-22d3ee?style=for-the-badge&logo=github&logoColor=black)](https://github.com/MairaRehmat?tab=repositories)
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1500&color=C0A062&center=true&vCenter=true&width=700&lines=Choose+your+path+and+never+regret+it.;—+Levi+Ackerman+⚔️" alt="Levi Ackerman quote" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MairaRehmat)
 
 </div>
+
+---
+
+## About Me
+
+Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on building secure systems, researching defensive and offensive security concepts, and applying AI to practical problems.
+
+---
+
+## Experience - Decode Labs
+
+**Cyber Security Intern (Remote)** | *Jun 2026 – Jul 2026*
+
+* Assisted with cybersecurity projects and research.
+* Applied cybersecurity best practices in assigned tasks.
+* Gained hands-on exposure to network and information security concepts.
+
+---
+
+## Medals and Certifications
+
+| Credential | Issuer / Platform | Date |
+| :--- | :--- | :--- |
+| **AI & Data Science Program** *(in progress)* | Saylani (SMIT) | 2026 |
+| **Introduction to Cybersecurity Awareness** | HP LIFE | Jun 2026 |
+| **Cyber Security Course** | Innovista | Aug 2026 |
+| **AI for Beginners** | HP LIFE | Jun 2026 |
+| **Cyber Security Intern** | Decode Labs | Jul 2026 |
+| **Deloitte Australia - Cyber Job Simulation** | Forage | Jun 2026 |
+
+<!-- Agar aap apni medals/achievements ki image lagana chahein to neeche wali line ka path apni repo ke mutabik update karein (alt="" rakhein taake naam show na ho):
+<p align="center">
+  <img src="./assets/medals.png" alt="" width="100%" />
+</p>
+-->
+
+---
+
+## My Ninja Achievements
+
+> *"No one knows what the outcome will be. So choose whatever you'll regret the least."* — **Levi Ackerman**
+
+* Completed hands-on cybersecurity simulation with **Deloitte Australia (Forage)**.
+* Completed remote internship experience at **Decode Labs**.
+* Actively advancing skills across **Cybersecurity** and **AI & Data Science**.
+
+---
+
+## Jutsu Arsenal - Tech Stack
+
+* **Security & Networking:** Network Security Fundamentals, Information Security Best Practices, Threat & Risk Awareness
+* **AI & Data:** AI Fundamentals, Data Science Foundations, Python & Analytical Workflows
+* **Developer Tools:** Git, GitHub, Linux / CLI Environments
+
+---
+
+## ID Card and Projects Dashboard
+
+* **Role:** Cybersecurity & AI Developer
+* **Status:** Building security & AI projects and expanding verified credentials
+* **Repositories:** Explore active code and project builds on [GitHub](https://github.com/MairaRehmat?tab=repositories)
+
+<!-- Agar dashboard ya ID card image add karni ho to exact path dein:
+<p align="center">
+  <img src="./assets/dashboard.png" alt="" width="100%" />
+</p>
+-->
+
+---
+
+## Let's Connect
+
+* **LinkedIn:** [Connect on LinkedIn](https://linkedin.com)
+* **Projects:** [View GitHub Projects](https://github.com/MairaRehmat?tab=repositories)
