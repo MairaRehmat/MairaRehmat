@@ -52,6 +52,6 @@ __________________________________________________________________________
 
 <div align="center">
 
-<strong>*"Give up on your dreams and die."* — Levi Ackerman</strong>
+<strong>*"GIVE UP ON YOUR DREAMS AND DIE."* — Levi Ackerman</strong>
 
 </div>
