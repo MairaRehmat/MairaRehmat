@@ -5,10 +5,7 @@
 </p>
 
 ---
-<p align="center">
-  <img src="./assets/about-card.png" alt="" width="100%" />
-</p>
----
+
 <div align="center">
   <img src="./assets/team7-dance.gif" alt="" width="420" />
 </div>
@@ -25,6 +22,11 @@
 <p align="center">
   <img src="./assets/certifications.png" alt="" width="100%" />
 </p>
+
+<p align="center">
+  <img src="./assets/about-card.png" alt="" width="100%" />
+</p>
+---
 __________________________________________________________________________
 
 ---
