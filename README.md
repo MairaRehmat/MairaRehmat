@@ -47,3 +47,6 @@ __________________________________________________________________________
 * **LinkedIn:** [Connect on LinkedIn](https://linkedin.com)
 * **Projects:** [View GitHub Projects](https://github.com/MairaRehmat?tab=repositories)
 
+---
+
+> *"Give up on your dreams and die."* — **Levi Ackerman**
