@@ -8,11 +8,19 @@
 
 </div>
 
+<p align="center">
+  <img src="./assets/first%20page.jpg" alt="" width="100%" />
+</p>
+
 ---
 
 ## About Me
 
 Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on building secure systems, researching defensive and offensive security concepts, and applying AI to practical problems.
+
+<p align="center">
+  <img src="./assets/about-card.png" alt="" width="100%" />
+</p>
 
 ---
 
@@ -25,7 +33,7 @@ Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on b
 * Gained hands-on exposure to network and information security concepts.
 
 <p align="center">
-  <img src="./assets/experience-aot.jpg" alt="" width="100%" />
+  <img src="./assets/experince%20card.jpeg" alt="" width="100%" />
 </p>
 
 ---
@@ -33,7 +41,7 @@ Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on b
 ## Medals and Certifications
 
 <p align="center">
-  <img src="./assets/medals-aot.jpg" alt="" width="100%" />
+  <img src="./assets/certifications.png" alt="" width="100%" />
 </p>
 
 | Credential | Issuer / Platform | Date |
@@ -55,6 +63,10 @@ Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on b
 * Completed remote internship experience at **Decode Labs**.
 * Actively advancing skills across **Cybersecurity** and **AI & Data Science**.
 
+<p align="center">
+  <img src="./assets/ninja-id%20achiement.jpeg" alt="" width="100%" />
+</p>
+
 ---
 
 ## Jutsu Arsenal - Tech Stack
@@ -62,6 +74,10 @@ Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on b
 * **Security & Networking:** Network Security Fundamentals, Information Security Best Practices, Threat & Risk Awareness
 * **AI & Data:** AI Fundamentals, Data Science Foundations, Python & Analytical Workflows
 * **Developer Tools:** Git, GitHub, Linux / CLI Environments
+
+<p align="center">
+  <img src="./assets/jutsu-stack.jpeg" alt="" width="100%" />
+</p>
 
 ---
 
@@ -71,9 +87,17 @@ Passionate about **Cybersecurity** and **Artificial Intelligence**, focused on b
 * **Status:** Building security & AI projects and expanding verified credentials
 * **Repositories:** Explore active code and project builds on [GitHub](https://github.com/MairaRehmat?tab=repositories)
 
+<p align="center">
+  <img src="./assets/Id-dashboard.jpeg" alt="" width="100%" />
+</p>
+
 ---
 
 ## Let's Connect
 
 * **LinkedIn:** [Connect on LinkedIn](https://linkedin.com)
 * **Projects:** [View GitHub Projects](https://github.com/MairaRehmat?tab=repositories)
+
+<p align="center">
+  <img src="./assets/connect-card.png" alt="" width="100%" />
+</p>
